@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Logistics Company - Reliable Freight Partner</title>
+    <style>
+        /* Modern, clean styling */
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f8f9fa;
+        }
+        
+        .container {
+            width: 90%;
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        /* Header */
+        header {
+            background: #2c3e50;
+            color: white;
+            padding: 1rem 0;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+        }
+        
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+        }
+        
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            text-align: center;
+            padding: 120px 0 80px;
+            margin-top: 60px;
+        }
+        
+        .hero h1 {
+            font-size: 2.8rem;
+            margin-bottom: 1rem;
+        }
+        
+        .hero p {
+            font-size: 1.3rem;
+            margin-bottom: 2rem;
+            opacity: 0.9;
+        }
+        
+        /* Sections */
+        section {
+            padding: 80px 0;
+            background: white;
+            margin: 20px 0;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        
+        h2 {
+            color: #2c3e50;
+            text-align: center;
+            margin-bottom: 3rem;
+            font-size: 2.2rem;
+        }
+        
+        /* Services Grid */
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            margin-top: 30px;
+        }
+        
+        .service-item {
+            background: #f8f9fa;
+            padding: 30px;
+            border-radius: 8px;
+            text-align: center;
+            border-left: 4px solid #3498db;
+            transition: transform 0.3s ease;
+        }
+        
+        .service-item:hover {
+            transform: translateY(-5px);
+        }
+        
+        .service-item h3 {
+            color: #2c3e50;
+            margin-bottom: 1rem;
+        }
+        
+        /* Why Choose Us */
+        .benefits-list {
+            max-width: 700px;
+            margin: 0 auto;
+        }
+        
+        .benefit-item {
+            background: #f8f9fa;
+            padding: 25px;
+            margin: 20px 0;
+            border-radius: 8px;
+            border-left: 4px solid #27ae60;
+        }
+        
+        .benefit-item strong {
+            color: #2c3e50;
+            display: block;
+            margin-bottom: 10px;
+            font-size: 1.1rem;
+        }
+        
+        /* Contact Section */
+        .contact-info {
+            text-align: center;
+            font-size: 1.1rem;
+        }
+        
+        .contact-info a {
+            color: #3498db;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        
+        .contact-info a:hover {
+            text-decoration: underline;
+        }
+        
+        .contact-item {
+            margin: 15px 0;
+            padding: 10px;
+        }
+        
+        /* Footer */
+        footer {
+            background: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 2rem 0;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-content">
+            <div class="logo">Your Logistics Company</div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <h1>Your Reliable Freight Partner</h1>
+            <p>Building strong partnerships with carriers through transparency and consistent freight</p>
+        </div>
+    </section>
+
+    <!-- Who We Are -->
+    <section id="about">
+        <div class="container">
+            <h2>Who We Are</h2>
+            <div style="text-align: center; max-width: 800px; margin: 0 auto; font-size: 1.1rem;">
+                <p>We are a dedicated logistics company built on the foundation of strong, mutually beneficial relationships with our carrier partners. We understand that your success is our success.</p>
+                <p>Our team brings years of experience in freight management, and we're committed to providing you with quality loads, fast payment, and the respect your business deserves.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Services -->
+    <section id="services">
+        <div class="container">
+            <h2>Our Services</h2>
+            <div class="services-grid">
+                <div class="service-item">
+                    <h3>Dry Van Freight</h3>
+                    <p>Reliable dry van services with consistent loads and competitive rates for all your standard freight needs.</p>
+                </div>
+                <div class="service-item">
+                    <h3>Refrigerated (Reefer)</h3>
+                    <p>Temperature-controlled solutions with proper handling for your sensitive and perishable cargo.</p>
+                </div>
+                <div class="service-item">
+                    <h3>Dedicated Lanes</h3>
+                    <p>Build predictable revenue with consistent freight on your core lanes and regular routes.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Partner With Us -->
+    <section id="why-us">
+        <div class="container">
+            <h2>Why Partner With Us?</h2>
+            <div class="benefits-list">
+                <div class="benefit-item">
+                    <strong>Fast & Reliable Payment</strong>
+                    We understand cash flow is critical. We offer quick-pay options and consistent payment cycles to keep your business moving smoothly.
+                </div>
+                <div class="benefit-item">
+                    <strong>Direct Communication</strong>
+                    No calling 1-800 numbers and waiting on hold. You'll have direct access to our team when you need us.
+                </div>
+                <div class="benefit-item">
+                    <strong>Quality Loads</strong>
+                    We focus on building long-term relationships with reputable shippers to provide you with better, more consistent freight.
+                </div>
+                <div class="benefit-item">
+                    <strong>Partnership Approach</strong>
+                    We see you as a strategic partner, not just a truck. We respect your time, your equipment, and your drivers.
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+        <div class="container">
+            <h2>Get In Touch</h2>
+            <div class="contact-info">
+                <p style="font-size: 1.2rem; margin-bottom: 2rem;">Ready to build a strong partnership? Let's talk about how we can find consistent, profitable freight for you.</p>
+                
+                <div class="contact-item">
+                    <strong>Email:</strong><br>
+                    <a href="mailto:youremail@yourcompany.com">youremail@yourcompany.com</a>
+                </div>
+                
+                <div class="contact-item">
+                    <strong>Phone:</strong><br>
+                    <a href="tel:555-123-4567">(555) 123-4567</a>
+                </div>
+                
+                <div class="contact-item">
+                    <strong>Available:</strong><br>
+                    Monday - Friday, 8:00 AM - 6:00 PM EST
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 Your Logistics Company. Building strong carrier relationships.</p>
+        </div>
+    </footer>
+</body>
+</html>
